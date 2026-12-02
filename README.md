@@ -24,7 +24,7 @@ Results may differ slightly from the manuscript depending on library versions an
 
 ## Citation
 
-Choudhury, S.S and Natarajan, E. (2026). Assessing Ligand- and Structure-Aware Graph Neural Networks for MCL-1 Affinity Prediction. bioRxiv. DOI: _[to be added]_ 
+Choudhury, S.S and Natarajan, E. (2026). Evaluating Ligand- and Structure-Aware Graph Neural Networks for MCL-1 Affinity Prediction : Internal and External Benchmarking. bioRxiv. DOI: _[to be added]_ 
 ## License
 
 MIT (see `LICENSE`). ChEMBL and BindingDB data are subject to their own terms.
