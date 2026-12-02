@@ -28,4 +28,3 @@ Choudhury, S.S and Natarajan, E. (2026). Evaluating Ligand- and Structure-Aware 
 ## License
 
 MIT (see `LICENSE`). ChEMBL and BindingDB data are subject to their own terms.
-
