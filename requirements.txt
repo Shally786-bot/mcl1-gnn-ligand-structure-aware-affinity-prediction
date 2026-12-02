@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated manuscript."
+title: "Evaluating Ligand- and Structure-Aware Graph Neural Networks for MCL-1 Affinity Prediction: Internal and External Benchmarking"
+type: software
+authors:
+  - family-names: "Choudhury"
+    given-names: "Shally"
+  - family-names: "Natarajan"
+    given names: "Elamathi"
+repository-code: "https://github.com/Shally786-bot/mcl1-gnn-ligand-structure-aware-affinity-prediction"
+license: MIT
+date-released: "2026-12-02"
